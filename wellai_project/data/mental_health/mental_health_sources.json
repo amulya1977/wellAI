@@ -1,0 +1,101 @@
+[
+  {
+    "id": "student_dataset_local",
+    "role": "student",
+    "scope": "general",
+    "title": "Supplied student mental-health survey dataset",
+    "organization": "User-provided dataset",
+    "year": 2026,
+    "url": "",
+    "study_type": "dataset",
+    "text": "The supplied student dataset contains 7022 records and variables including stress level, depression score, anxiety score, sleep quality, physical activity, diet quality, social support, financial stress, extracurricular involvement, credit load and residence type. Mean stress is 2.43 on the dataset scale. The dataset does not contain AI-use variables, so it can support general descriptive or predictive mental-health analysis but cannot establish whether AI causes changes in student mental health. Observed associations should be treated as descriptive, not causal."
+  },
+  {
+    "id": "who_adolescent_mental_health_2025",
+    "role": "student",
+    "scope": "general",
+    "title": "WHO \u2014 Mental health of adolescents",
+    "organization": "World Health Organization",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+    "study_type": "fact_sheet",
+    "text": "WHO identifies adolescence as a formative period for mental health. Healthy sleep, regular exercise, coping and interpersonal skills, and supportive family, school and community environments are protective. Risk can increase with adversity, peer pressure, difficult home or peer relationships, violence, bullying, harsh parenting, socioeconomic problems and lack of access to quality support. WHO estimates that about one in seven 10\u201319-year-olds experiences a mental health condition globally."
+  },
+  {
+    "id": "frontiers_student_ai_wellbeing_2025",
+    "role": "student",
+    "scope": "ai",
+    "title": "Exploring the effects of artificial intelligence on student and academic well-being in higher education",
+    "organization": "Frontiers in Psychology",
+    "year": 2025,
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1498132/full",
+    "study_type": "mini_review",
+    "text": "This peer-reviewed mini-review reports that AI in higher education may support personalized learning, communication efficiency and some forms of mental-health support, while also raising concerns about digital fatigue, loneliness, technostress, reduced face-to-face interaction, over-reliance, social isolation, anxiety and privacy. The review emphasizes that empirical evidence is still limited and balanced integration is needed."
+  },
+  {
+    "id": "frontiers_genai_student_wellbeing_2025",
+    "role": "student",
+    "scope": "ai",
+    "title": "How generative artificial intelligence transforms teaching and influences student wellbeing in future education",
+    "organization": "Frontiers in Education",
+    "year": 2025,
+    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1594572/full",
+    "study_type": "systematic_review",
+    "text": "This systematic review examines opportunities and threats of generative AI in education and student well-being. Potential benefits include personalized support and learning efficiency. Reported concerns include unreliable outputs, dependence, privacy, weakened human interaction, academic-integrity pressure and risks to mental well-being. The review argues for human-centred implementation rather than assuming that more AI use is automatically beneficial."
+  },
+  {
+    "id": "unesco_genai_education_2023_mh",
+    "role": "both",
+    "scope": "ai",
+    "title": "UNESCO \u2014 Guidance for Generative AI in Education and Research",
+    "organization": "UNESCO",
+    "year": 2023,
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
+    "study_type": "guidance",
+    "text": "UNESCO recommends a human-centred approach to generative AI in education. It highlights opportunities for learning support and teacher productivity while warning about privacy, reliability, unequal access, assessment integrity, over-dependence and the need to preserve human agency, critical thinking and appropriate governance."
+  },
+  {
+    "id": "teacher_dataset_article_2025",
+    "role": "teacher",
+    "scope": "general",
+    "title": "Dataset on teacher well-being and student\u2013teacher relationships in Indonesian schools",
+    "organization": "Data in Brief / Universitas Indonesia",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.dib.2025.111793",
+    "study_type": "dataset_article",
+    "text": "The published dataset includes 1,341 teachers and measures Teacher Subjective Well-being (TSWB) and Student-Teacher Relationship (STR). In the supplied data, mean TSWB is 3.37 and mean STR is 3.55. TSWB and STR correlate at approximately r=0.55. Permanent teachers have slightly higher mean TSWB than non-permanent teachers in the dataset. The design is self-report and correlational, with convenience sampling in Indonesia, so the results do not establish causation and should not be generalized directly to India."
+  },
+  {
+    "id": "oecd_talis_teacher_wellbeing_2024",
+    "role": "teacher",
+    "scope": "general",
+    "title": "OECD TALIS 2024 \u2014 Thriving in teaching",
+    "organization": "OECD",
+    "year": 2025,
+    "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/thriving-in-teaching_340c1305.html",
+    "study_type": "international_survey",
+    "text": "TALIS 2024 reports substantial cross-country variation in teacher well-being and work stress. Across OECD systems, about 19% of lower-secondary teachers report experiencing work stress 'a lot'. The wider TALIS analysis links teacher well-being to working conditions and shows that administrative workload, classroom demands, school context, support and professional conditions matter for stress and job satisfaction."
+  },
+  {
+    "id": "oecd_talis_teacher_demands_2024",
+    "role": "teacher",
+    "scope": "general",
+    "title": "OECD TALIS 2024 \u2014 The demands of teaching",
+    "organization": "OECD",
+    "year": 2025,
+    "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/the-demands-of-teaching_0e941e2f.html",
+    "study_type": "international_survey",
+    "text": "OECD TALIS 2024 identifies administrative workload as a major source of work-related stress for teachers, alongside classroom discipline, adapting instruction to diverse needs, system change and appraisal. On average across OECD systems, about half of teachers identify excessive administrative work as a source of work-related stress."
+  },
+  {
+    "id": "teacher_ai_work_stress_talis_2026",
+    "role": "teacher",
+    "scope": "ai",
+    "title": "Tools as well-being? AI teaching applications and teacher work stress: Evidence from TALIS 2024",
+    "organization": "Teaching and Teacher Education / Elsevier",
+    "year": 2026,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26003598",
+    "study_type": "cross_national_observational",
+    "text": "Using TALIS 2024 data across many countries and regions, this study reports that AI teaching applications are associated overall with lower teacher work stress, including workload and workplace stress, but the relationship is context-dependent. The association is stronger in some groups and developing-country contexts, while some developed-country contexts show the opposite pattern. The study does not prove that AI causes the observed stress differences."
+  }
+]

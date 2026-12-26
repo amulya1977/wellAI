@@ -1,0 +1,23 @@
+{
+  "student": {
+    "rows": 7022,
+    "target": "Elevated stress (Stress_Level >= 4; research/demo threshold)",
+    "positive_rate": 0.286,
+    "accuracy": 0.719,
+    "precision": 0.508,
+    "recall": 0.552,
+    "f1": 0.529,
+    "roc_auc": 0.682,
+    "model": "LogisticRegression",
+    "note": "Research/demo model. Predicts a dataset-defined elevated stress pattern, not a clinical diagnosis."
+  },
+  "teacher": {
+    "rows": 1341,
+    "target": "Teacher Subjective Well-being mean (TSWB_Mean, 1\u20134)",
+    "model": "RandomForestRegressor",
+    "mae": 0.254,
+    "rmse": 0.313,
+    "r2": 0.337,
+    "note": "Research/demo model. The dataset is Indonesian and should not be treated as a diagnostic or India-specific clinical model."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "student": {
+    "rows": 7022,
+    "columns": [
+      "Age",
+      "Course",
+      "Gender",
+      "CGPA",
+      "Stress_Level",
+      "Depression_Score",
+      "Anxiety_Score",
+      "Sleep_Quality",
+      "Physical_Activity",
+      "Diet_Quality",
+      "Social_Support",
+      "Relationship_Status",
+      "Substance_Use",
+      "Counseling_Service_Use",
+      "Family_History",
+      "Chronic_Illness",
+      "Financial_Stress",
+      "Extracurricular_Involvement",
+      "Semester_Credit_Load",
+      "Residence_Type"
+    ],
+    "stress_mean": 2.428,
+    "depression_mean": 2.254,
+    "anxiety_mean": 2.3,
+    "stress_distribution": {
+      "0": 1098,
+      "1": 1233,
+      "2": 1279,
+      "3": 1405,
+      "4": 992,
+      "5": 1015
+    },
+    "sleep_stress_means": {
+      "Average": 2.434,
+      "Good": 2.433,
+      "Poor": 2.378
+    },
+    "social_support_stress_means": {
+      "High": 2.448,
+      "Low": 2.488,
+      "Moderate": 2.392
+    },
+    "note": "Descriptive only. The supplied dataset does not contain AI-use variables and does not establish causes."
+  },
+  "teacher": {
+    "rows": 1341,
+    "tswb_mean": 3.366,
+    "str_mean": 3.552,
+    "correlation_tswb_str": 0.546,
+    "nonpermanent_tswb_mean": 3.322,
+    "permanent_tswb_mean": 3.39,
+    "note": "Descriptive/correlational only. The sample is from Indonesia; it should not be generalized directly to Indian teachers."
+  }
+}

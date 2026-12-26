@@ -1,0 +1,30 @@
+{
+  "student": [
+    {
+      "scope": "both",
+      "question": "How are student stress and well-being affected by general academic/lifestyle factors and by AI use in education?"
+    },
+    {
+      "scope": "ai",
+      "question": "Can heavy reliance on generative AI affect student anxiety, social interaction or academic confidence?"
+    },
+    {
+      "scope": "general",
+      "question": "What general factors in the current evidence are associated with student mental health and well-being?"
+    }
+  ],
+  "teacher": [
+    {
+      "scope": "both",
+      "question": "How are teacher stress and well-being affected by working conditions and by AI use in teaching?"
+    },
+    {
+      "scope": "ai",
+      "question": "Does AI reduce teacher workload and stress, or can it create new technology-related stress?"
+    },
+    {
+      "scope": "general",
+      "question": "What general factors in the evidence are associated with teacher well-being and work stress?"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ilo_genai_jobs",
+    "title": "ILO — Generative AI and Jobs",
+    "organization": "International Labour Organization",
+    "year": 2023,
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+    "text": "Generative AI is more likely to transform many occupations by automating selected tasks than to eliminate every task in those occupations. Clerical and highly routine information-processing work can face greater exposure, while job quality and transition policies matter for outcomes."
+  },
+  {
+    "id": "oecd_ai_labour",
+    "title": "OECD — Artificial Intelligence and the Labour Market",
+    "organization": "OECD",
+    "year": 2023,
+    "url": "https://www.oecd.org/employment-outlook/",
+    "text": "AI can raise productivity and change task composition, but its employment effects depend on adoption, worker skills, workplace practices, and whether technology complements or substitutes human work. Training and worker participation can improve adjustment."
+  },
+  {
+    "id": "who_ai_health",
+    "title": "WHO — Ethics and Governance of AI for Health",
+    "organization": "World Health Organization",
+    "year": 2021,
+    "url": "https://www.who.int/publications/i/item/9789240029200",
+    "text": "AI in health can support diagnosis and decision-making, but governance must address safety, transparency, accountability, privacy, inclusiveness, and human oversight. Benefits are not automatic when deployment conditions are weak."
+  },
+  {
+    "id": "unesco_genai_education",
+    "title": "UNESCO — Guidance for Generative AI in Education and Research",
+    "organization": "UNESCO",
+    "year": 2023,
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
+    "text": "Generative AI can support personalized learning and teacher productivity, while also raising concerns about reliability, privacy, unequal access, assessment integrity, and the need for human-centered educational design."
+  },
+  {
+    "id": "imf_ai_work",
+    "title": "IMF — AI and the Future of Work",
+    "organization": "International Monetary Fund",
+    "year": 2024,
+    "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+    "text": "AI exposure is substantial in many advanced and emerging economies. Some workers may gain from productivity-enhancing complementarity while others may face substitution pressure, making distributional effects, reskilling, and social protection important."
+  },
+  {
+    "id": "nist_ai_rmf",
+    "title": "NIST — AI Risk Management Framework",
+    "organization": "NIST",
+    "year": 2023,
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "text": "Responsible AI deployment requires systematic attention to validity, reliability, safety, security, resilience, accountability, transparency, explainability, privacy, and fairness. Risk management should continue throughout the AI lifecycle."
+  },
+  {
+    "id": "wef_future_jobs",
+    "title": "World Economic Forum — Future of Jobs",
+    "organization": "World Economic Forum",
+    "year": 2025,
+    "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+    "text": "Employers expect technology adoption to reshape job roles and skill demand. Upskilling and reskilling are central responses, and the balance between job creation, displacement, and augmentation differs across sectors and occupations."
+  },
+  {
+    "id": "human_centered_automation",
+    "title": "Human-centered automation — starter synthesis",
+    "organization": "WellAI starter knowledge base",
+    "year": 2026,
+    "url": "",
+    "text": "Automation outcomes are often better when systems remove repetitive workload while preserving meaningful human control, escalation paths, learning opportunities, and accountability. Poorly designed monitoring and abrupt workforce changes can reduce trust and well-being."
+  }
+]

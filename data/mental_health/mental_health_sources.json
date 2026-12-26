@@ -1,0 +1,167 @@
+[
+  {
+    "id": "student_dataset_local",
+    "role": "student",
+    "scope": "general",
+    "title": "Supplied student mental-health survey dataset",
+    "organization": "User-provided dataset",
+    "year": 2026,
+    "url": "",
+    "study_type": "dataset",
+    "text": "The supplied student dataset contains 7022 records and variables including stress level, depression score, anxiety score, sleep quality, physical activity, diet quality, social support, financial stress, extracurricular involvement, credit load and residence type. Mean stress is 2.43 on the dataset scale. The dataset does not contain AI-use variables, so it can support general descriptive or predictive mental-health analysis but cannot establish whether AI causes changes in student mental health. Observed associations should be treated as descriptive, not causal."
+  },
+  {
+    "id": "who_adolescent_mental_health_2025",
+    "role": "student",
+    "scope": "general",
+    "title": "WHO — Mental health of adolescents",
+    "organization": "World Health Organization",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+    "study_type": "fact_sheet",
+    "text": "WHO identifies adolescence as a formative period for mental health. Healthy sleep, regular exercise, coping and interpersonal skills, and supportive family, school and community environments are protective. Risk can increase with adversity, peer pressure, difficult home or peer relationships, violence, bullying, harsh parenting, socioeconomic problems and lack of access to quality support. WHO estimates that about one in seven 10–19-year-olds experiences a mental health condition globally."
+  },
+  {
+    "id": "frontiers_student_ai_wellbeing_2025",
+    "role": "student",
+    "scope": "ai",
+    "title": "Exploring the effects of artificial intelligence on student and academic well-being in higher education",
+    "organization": "Frontiers in Psychology",
+    "year": 2025,
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1498132/full",
+    "study_type": "mini_review",
+    "text": "This peer-reviewed mini-review reports that AI in higher education may support personalized learning, communication efficiency and some forms of mental-health support, while also raising concerns about digital fatigue, loneliness, technostress, reduced face-to-face interaction, over-reliance, social isolation, anxiety and privacy. The review emphasizes that empirical evidence is still limited and balanced integration is needed."
+  },
+  {
+    "id": "frontiers_genai_student_wellbeing_2025",
+    "role": "student",
+    "scope": "ai",
+    "title": "How generative artificial intelligence transforms teaching and influences student wellbeing in future education",
+    "organization": "Frontiers in Education",
+    "year": 2025,
+    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1594572/full",
+    "study_type": "systematic_review",
+    "text": "This systematic review examines opportunities and threats of generative AI in education and student well-being. Potential benefits include personalized support and learning efficiency. Reported concerns include unreliable outputs, dependence, privacy, weakened human interaction, academic-integrity pressure and risks to mental well-being. The review argues for human-centred implementation rather than assuming that more AI use is automatically beneficial."
+  },
+  {
+    "id": "unesco_genai_education_2023_mh",
+    "role": "both",
+    "scope": "ai",
+    "title": "UNESCO — Guidance for Generative AI in Education and Research",
+    "organization": "UNESCO",
+    "year": 2023,
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
+    "study_type": "guidance",
+    "text": "UNESCO recommends a human-centred approach to generative AI in education. It highlights opportunities for learning support and teacher productivity while warning about privacy, reliability, unequal access, assessment integrity, over-dependence and the need to preserve human agency, critical thinking and appropriate governance."
+  },
+  {
+    "id": "teacher_dataset_article_2025",
+    "role": "teacher",
+    "scope": "general",
+    "title": "Dataset on teacher well-being and student–teacher relationships in Indonesian schools",
+    "organization": "Data in Brief / Universitas Indonesia",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.dib.2025.111793",
+    "study_type": "dataset_article",
+    "text": "The published dataset includes 1,341 teachers and measures Teacher Subjective Well-being (TSWB) and Student-Teacher Relationship (STR). In the supplied data, mean TSWB is 3.37 and mean STR is 3.55. TSWB and STR correlate at approximately r=0.55. Permanent teachers have slightly higher mean TSWB than non-permanent teachers in the dataset. The design is self-report and correlational, with convenience sampling in Indonesia, so the results do not establish causation and should not be generalized directly to India."
+  },
+  {
+    "id": "oecd_talis_teacher_wellbeing_2024",
+    "role": "teacher",
+    "scope": "general",
+    "title": "OECD TALIS 2024 — Thriving in teaching",
+    "organization": "OECD",
+    "year": 2025,
+    "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/thriving-in-teaching_340c1305.html",
+    "study_type": "international_survey",
+    "text": "TALIS 2024 reports substantial cross-country variation in teacher well-being and work stress. Across OECD systems, about 19% of lower-secondary teachers report experiencing work stress 'a lot'. The wider TALIS analysis links teacher well-being to working conditions and shows that administrative workload, classroom demands, school context, support and professional conditions matter for stress and job satisfaction."
+  },
+  {
+    "id": "oecd_talis_teacher_demands_2024",
+    "role": "teacher",
+    "scope": "general",
+    "title": "OECD TALIS 2024 — The demands of teaching",
+    "organization": "OECD",
+    "year": 2025,
+    "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/the-demands-of-teaching_0e941e2f.html",
+    "study_type": "international_survey",
+    "text": "OECD TALIS 2024 identifies administrative workload as a major source of work-related stress for teachers, alongside classroom discipline, adapting instruction to diverse needs, system change and appraisal. On average across OECD systems, about half of teachers identify excessive administrative work as a source of work-related stress."
+  },
+  {
+    "id": "teacher_ai_work_stress_talis_2026",
+    "role": "teacher",
+    "scope": "ai",
+    "title": "Tools as well-being? AI teaching applications and teacher work stress: Evidence from TALIS 2024",
+    "organization": "Teaching and Teacher Education / Elsevier",
+    "year": 2026,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0742051X26003598",
+    "study_type": "cross_national_observational",
+    "text": "Using TALIS 2024 data across many countries and regions, this study reports that AI teaching applications are associated overall with lower teacher work stress, including workload and workplace stress, but the relationship is context-dependent. The association is stronger in some groups and developing-country contexts, while some developed-country contexts show the opposite pattern. The study does not prove that AI causes the observed stress differences."
+  },
+  {
+    "id": "student_ai_occupational_anxiety_dataset_2026",
+    "role": "student",
+    "scope": "ai",
+    "title": "AI-Induced Occupational Anxiety Scale (AIOAS) university-student dataset",
+    "organization": "Zenodo / Bartin University and collaborators",
+    "year": 2026,
+    "url": "https://zenodo.org/records/20475015",
+    "study_type": "scale_validation_dataset",
+    "text": "This open scale-validation dataset contains anonymized item-level responses from 860 university students. It includes 344 participants in an exploratory-factor-analysis sheet and 516 in a confirmatory-factor-analysis/IRT sheet. The initial instrument has 30 Likert items; the validated final AIOAS has 22 items across Job Security Anxiety, Competition Anxiety, Occupational Uncertainty Anxiety and Adaptation Anxiety. It is direct dataset evidence for AI-related career anxiety, but it does not establish that AI exposure causes clinical mental-health outcomes."
+  },
+  {
+    "id": "teacher_occupational_wellbeing_study_2026",
+    "role": "teacher",
+    "scope": "general",
+    "title": "The Teachers' Occupational Wellbeing Study",
+    "organization": "University of Helsinki / Zenodo",
+    "year": 2026,
+    "url": "https://zenodo.org/records/20916442",
+    "study_type": "longitudinal_and_repeated_survey_dataset",
+    "text": "The Teachers' Occupational Wellbeing Study examines Finnish teachers' occupational wellbeing together with predictors, outcomes, demographics, educational level and institutional context. Open datasets are available for multiple time points from 2020 to 2022, with accompanying scale documentation and time-series materials. It is useful for general teacher wellbeing and work-context questions, while country and time-period differences should be considered before generalising findings."
+  },
+  {
+    "id": "teacher_ai_literacy_anxiety_dataset_2026",
+    "role": "teacher",
+    "scope": "ai",
+    "title": "Psychological Dynamics between Teachers' AI Literacy and AI Anxiety",
+    "organization": "Zenodo research dataset",
+    "year": 2026,
+    "url": "https://zenodo.org/records/19483484",
+    "study_type": "teacher_ai_literacy_anxiety_dataset",
+    "text": "This public teacher dataset is linked to research on AI literacy, AI anxiety, innovative thinking and AI-TPACK. The associated study reports 378 Turkish teachers and finds AI anxiety negatively related to AI literacy/AI-TPACK-related constructs. It is useful for questions about teacher anxiety, confidence, literacy and adaptation to AI, while the observational design does not establish causality."
+  },
+  {
+    "id": "india_teacher_ai_tpack_readiness_2026",
+    "role": "teacher",
+    "scope": "ai",
+    "title": "AI in Education: Teacher Readiness and AI-TPACK Survey Dataset with Qualitative Coding (India, N=208)",
+    "organization": "Zenodo / Council for Creative Education and University of Jyvaskyla",
+    "year": 2026,
+    "url": "https://zenodo.org/records/19286734",
+    "study_type": "mixed_methods_teacher_readiness_dataset",
+    "text": "This India-focused open dataset contains anonymised quantitative and qualitative data from 208 educators across Mumbai, Pune, Bengaluru, Rajasthan and other regions. Its survey sheet has 208 participants and 28 variables, including CK, PK, AI-TK, AI-TCK, AI-TPK and AI-TPACK domain scores, plus confidence/readiness and qualitative responses about AI adoption and systemic challenges. It gives India-specific AI-readiness evidence, but is not itself a clinical mental-health dataset."
+  },
+  {
+    "id": "oecd_talis_ai_use_teachers_2024",
+    "role": "teacher",
+    "scope": "ai",
+    "title": "OECD TALIS 2024 — Teachers' use of artificial intelligence",
+    "organization": "OECD",
+    "year": 2025,
+    "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/teaching-for-today-s-world_eefb146b.html",
+    "study_type": "international_teacher_survey",
+    "text": "TALIS 2024 reports how lower-secondary teachers use AI across participating education systems. Among teachers who report using AI, common uses include learning or summarising topics and generating lesson plans, while smaller shares report using it for student-data review or grading. TALIS also captures teachers' views about AI and wider working conditions. These data provide large-scale context for AI adoption, but cross-sectional survey patterns should not be treated as proof that AI causes changes in teacher mental health."
+  },
+  {
+    "id": "student_ussq_2026",
+    "role": "student",
+    "scope": "general",
+    "title": "University Student Stressors Questionnaire (USSQ): Validation Dataset",
+    "organization": "Universidad Pública de Navarra / Zenodo",
+    "year": 2026,
+    "url": "https://zenodo.org/records/20529873",
+    "study_type": "academic_stress_validation_dataset",
+    "text": "This open anonymized university-student dataset contains responses to a 29-item University Student Stressors Questionnaire covering seven dimensions of academic stress. It also includes demographic variables and external-validity measures from DASS-21 (depression, anxiety and stress) and the Ryff Psychological Well-Being Scale. It is strong dataset evidence for general student academic stress and well-being, but the Spanish university sample and psychometric/observational design limit causal or cross-country generalization."
+  }
+]
